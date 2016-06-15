@@ -98,10 +98,10 @@ $ pod update
 #### 6.3.1 <a name="6-3-1"></a>创建播放器用的 ViewController
 
 * 创建 View Controller 如图所示，
-![](../screensnap/CreatePlayer-01.png)
+![](https://github.com/pili-engineering/PLPlayerKit/blob/master/screensnap/CreatePlayer-01.png)
 
 * 选择subclass为 `UIViewController`，如图所示
-![](../screensnap/CreatePlayer-02.png)
+![](https://github.com/pili-engineering/PLPlayerKit/blob/master/screensnap/CreatePlayer-02.png)
 
 #### 6.3.2 <a name="6-3-2"></a>添加引用
 
@@ -124,7 +124,7 @@ $ pod update
 #### 6.3.4 <a name="6-3-4"></a>添加 App Transport Security Setting
 
 * 如图所示
-![](../screensnap/permession.jpg)
+![](https://github.com/pili-engineering/PLPlayerKit/blob/master/screensnap/permession.jpg)
 
 #### 6.3.5 <a name="6-3-5"></a>创建对象
 * 在 `PLPlayerViewController.m` 文件中，在 `- (void)viewDidLoad` 方法内实例化 PLPlayerOption 对象并改变所需设置的属性值用于初始化 PLPlayer 的相关配置参数并且实用实例化 PLPlayer，并且指定 delegate，特别说明的是，在创建 PLPlayer 时，我们要用到播放的 url，我假设你已经知道了直播对应的 rtmp 播放地址。
@@ -167,7 +167,7 @@ self.player.delegate = self;
 #### 7.2.2 <a name="7-2-2"></a>配置 Required background modes
 
 * 配置如图所示
-![](../screensnap/AllowBackground.png)
+![](https://github.com/pili-engineering/PLPlayerKit/blob/master/screensnap/AllowBackground.png)
 
 #### 7.2.2 <a name="7-2-2"></a>设置 player 相关属性支持后台播放
 ```Objective-C
