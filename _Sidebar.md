@@ -19,6 +19,6 @@
 	 - 5.4 [网络异常处理](https://github.com/alwaysmavs/PLPlayerKit/wiki/5-%E5%8A%9F%E8%83%BD%E4%BD%BF%E7%94%A8#5.4)
 - 6 [知识的补充和说明](https://github.com/alwaysmavs/PLPlayerKit/wiki/6-%E7%9F%A5%E8%AF%86%E7%9A%84%E8%A1%A5%E5%85%85%E4%B8%8E%E5%BB%BA%E8%AE%AE#6)
 	 - 6.1 [跳帧策略](https://github.com/alwaysmavs/PLPlayerKit/wiki/6-%E7%9F%A5%E8%AF%86%E7%9A%84%E8%A1%A5%E5%85%85%E4%B8%8E%E5%BB%BA%E8%AE%AE#6.1)
-- 7 [API查询](#7)
-	- [api_reference](#1)
+- 7 [API查询](https://github.com/alwaysmavs/PLPlayerKit/wiki/7-API%E5%8F%82%E8%80%83#7)
+	- [api_reference](https://github.com/alwaysmavs/PLPlayerKit/wiki/7-API%E5%8F%82%E8%80%83#1)
 - 8 [历史记录](#8)
